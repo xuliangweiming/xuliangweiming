@@ -1,44 +1,45 @@
 # Liang Xu
 
-**Business, knowledge & social responsibility**
+**Ageing, care & wellbeing**
 
-> Portfolio framework · Research writing and supporting records are being prepared.
+I write about how health, social relationships and care shape later life. My recent work combines analysis of US survey data with close reading of Japanese public texts.
 
-<img align="right" src="portrait-placeholder.svg" width="200" alt="IMAGE 01: reserved space for an authentic professional portrait" />
+**[Personal website](https://xuliangweiming.github.io/)** · [ORCID](https://orcid.org/0009-0004-6634-177X)
 
-## About
+## Selected writing
 
-**TEXT 01 — Background introduction, 80–120 words.**
+### [Care Responsibility, Participation and Consultation in Japanese Public Texts on Ageing](https://zenodo.org/records/23193663)
 
-Introduce the pharmaceutical business background and the university-appointed industry teaching role. The preparation notes suggest a traditional medicine and health-industry context: establish the actual work from primary records before incorporating it. State the organisation, exact title, dates and responsibilities only after checking the underlying records. Explain the questions that led from practice towards anthropology.
+*Preprint · October 2026*
 
-### Questions guiding this portfolio
+A close reading of three public texts on vaccination assistance, care managers’ pay and consultation on Respect for the Aged gatherings.
 
-- How do pharmaceutical businesses relate scientific innovation, commercial returns and social responsibility?
-- How does industry experience become recognised as expertise in university teaching?
-- How can a practitioner examine the assumptions and limits of their own professional knowledge?
+### [Changes across Periods in the Proportion of Older Americans Reporting Low Happiness](https://zenodo.org/records/23140314)
 
-<br clear="all" />
+*Preprint · October 2026*
 
-## Research & writing
+A comparison of self-reported low happiness among adults aged 65 and over across five waves of the US General Social Survey.
 
-| Project | Question and planned material | Status |
-|---|---|---|
-| [Pharmaceutical value](https://github.com/xuliangweiming/pharmaceutical-value) | Public corporate texts on innovation, patient benefit and commercial value | Research framework |
-| [Expertise & teaching](https://github.com/xuliangweiming/expertise-and-teaching) | Industry teaching roles, professional knowledge and institutional recognition | Research framework |
+## University appointments
 
-## Professional background
+My professional background is in the traditional Chinese medicine sector in Chengdu.
 
-[Appointments, selected awards and educational service](https://github.com/xuliangweiming/professional-background)
+- **Industry Mentor** · School of Accounting, Southwestern University of Finance and Economics · Professional doctoral students in accounting and auditing, September 2025–September 2030.
+- **External MPA Mentor** · School of Government, Beijing Normal University · June 2025–June 2028.
+- **Practice Professor** · Western Business School, Southwestern University of Finance and Economics · Three-year appointment issued in May 2025.
 
-**TEXT 02 — Short factual overview, 40–60 words.** Summarise the verified appointment, selected awards and service roles. Supporting records belong in the background repository.
+## Recognition and educational service
 
-**Image placement:** portrait here; teaching photograph with the teaching project; appointment, award and service images in the background repository.
+- **Outstanding Private Entrepreneur of Wenjiang District** · Awarded in December 2018 by the CPC Wenjiang District Committee and the People’s Government of Wenjiang District, Chengdu.
+- **Social practice mentor, 优师计划** · Recognised for mentoring by the Communist Youth League committee of Beijing Normal University’s Zhuhai campus and the Beijing Normal University Education Foundation.
+- **Zhang Qicheng Scholarship** · Represented the contributing entrepreneurs at the scholarship signing ceremony at Chengdu University of Traditional Chinese Medicine in April 2024.
 
-## Existing website
+<img src="https://www.cdutcm.edu.cn/__local/4/71/B3/6B6079D26AC6E467C97A4954914_A71546B3_30DDD.jpg?e=.jpg" width="540" alt="Liang Xu and the other signatories signing the Zhang Qicheng Scholarship donation agreement">
 
-[Annotated layout preview — text and image positions](https://xuliangweiming.github.io/portfolio-framework.html)
+*Signing ceremony, April 2024. [Photo and report from Chengdu University of Traditional Chinese Medicine](https://www.cdutcm.edu.cn/info/1074/16271.htm).*
 
-[Personal website](https://xuliangweiming.github.io/) · [Website source](https://github.com/xuliangweiming/xuliangweiming.github.io)
+## Education
 
-The website is retained while this additional portfolio structure is developed.
+- **Audencia Business School** · Doctorate in Business Administration (DBA), 2025
+- **University of Leeds** · MA in Advertising and Marketing
+- **Southwestern University of Finance and Economics** · Bachelor’s degree in Accounting
