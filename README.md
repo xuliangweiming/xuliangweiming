@@ -2,23 +2,9 @@
 
 **Ageing, care & wellbeing**
 
-I write about how health, social relationships and care shape later life. My recent work combines analysis of US survey data with close reading of Japanese public texts.
+I am interested in how health, social relationships and care shape later life.
 
 **[Personal website](https://xuliangweiming.github.io/)** · [ORCID](https://orcid.org/0009-0004-6634-177X)
-
-## Selected writing
-
-### [Care Responsibility, Participation and Consultation in Japanese Public Texts on Ageing](https://zenodo.org/records/23193663)
-
-*Preprint · October 2026*
-
-A close reading of three public texts on vaccination assistance, care managers’ pay and consultation on Respect for the Aged gatherings.
-
-### [Changes across Periods in the Proportion of Older Americans Reporting Low Happiness](https://zenodo.org/records/23140314)
-
-*Preprint · October 2026*
-
-A comparison of self-reported low happiness among adults aged 65 and over across five waves of the US General Social Survey.
 
 ## University appointments
 
