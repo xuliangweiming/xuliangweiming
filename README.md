@@ -28,15 +28,15 @@ My professional background is in the traditional Chinese medicine sector in Chen
 - **External MPA Mentor** · School of Government, Beijing Normal University · June 2025–June 2028.
 - **Practice Professor** · Western Business School, Southwestern University of Finance and Economics · Three-year appointment issued in May 2025.
 
+<img src="industry-mentor-appointment.jpg" width="540" alt="Liang Xu and a university representative holding the industry mentor appointment folder on stage">
+
+*Industry mentor appointment presentation at the School of Accounting, Southwestern University of Finance and Economics.*
+
 ## Recognition and educational service
 
 - **Outstanding Private Entrepreneur of Wenjiang District** · Awarded in December 2018 by the CPC Wenjiang District Committee and the People’s Government of Wenjiang District, Chengdu.
 - **Social practice mentor, 优师计划** · Recognised for mentoring by the Communist Youth League committee of Beijing Normal University’s Zhuhai campus and the Beijing Normal University Education Foundation.
-- **Zhang Qicheng Scholarship** · Represented the contributing entrepreneurs at the scholarship signing ceremony at Chengdu University of Traditional Chinese Medicine in April 2024.
-
-<img src="https://www.cdutcm.edu.cn/__local/4/71/B3/6B6079D26AC6E467C97A4954914_A71546B3_30DDD.jpg?e=.jpg" width="540" alt="Liang Xu and the other signatories signing the Zhang Qicheng Scholarship donation agreement">
-
-*Signing ceremony, April 2024. [Photo and report from Chengdu University of Traditional Chinese Medicine](https://www.cdutcm.edu.cn/info/1074/16271.htm).*
+- **Zhang Qicheng Scholarship** · Represented the contributing entrepreneurs at the scholarship signing ceremony at Chengdu University of Traditional Chinese Medicine in April 2024. [University report and photographs](https://www.cdutcm.edu.cn/info/1074/16271.htm)
 
 ## Education
 
