@@ -4,12 +4,7 @@
 
 My professional background is in the traditional Chinese medicine sector in Chengdu. I am interested in how families, communities and health organisations shape health and care in later life in China.
 
-[Research interests](#research-interests) · [University appointments](#university-appointments) · [Educational service](#educational-service) · [Photos](#in-photographs) · [Education](#education)
-
-<p>
-  <a href="https://www.cdutcm.edu.cn/info/1074/16271.htm"><img src="zhang-qicheng-scholarship-address-2024.jpg" width="740" alt="Liang Xu speaking at the Zhang Qicheng Scholarship signing ceremony"></a><br>
-  <sub>Speaking as a donor representative at the Zhang Qicheng Scholarship signing ceremony, 18 April 2024. Photo by <a href="https://www.cdutcm.edu.cn/info/1074/16271.htm">Chengdu University of Traditional Chinese Medicine</a>.</sub>
-</p>
+[Research interests](#research-interests) · [University appointments](#university-appointments) · [Educational service](#educational-service) · [Selected photographs](#selected-photographs) · [Education](#education)
 
 ## Research interests
 
@@ -35,66 +30,47 @@ My professional background is in the traditional Chinese medicine sector in Chen
 - **Zhang Qicheng Scholarship, Tsinghua University.** I attended the June 2023 donation ceremony as one of the contributing entrepreneurs. [University report](https://www.tsinghua.edu.cn/info/1182/104608.htm)
 - **Social practice mentor, 优师计划.** Recognised for this role by the Communist Youth League committee of Beijing Normal University’s Zhuhai campus and the Beijing Normal University Education Foundation.
 
-## In photographs
+<p>
+  <a href="zhang-qicheng-scholarship-address-2024.jpg"><img src="zhang-qicheng-scholarship-address-2024.jpg" width="740" alt="Liang Xu speaking at the Zhang Qicheng Scholarship signing ceremony"></a><br>
+  <sub>Spoke as a donor representative at the Zhang Qicheng Scholarship signing ceremony · 18 April 2024. Photo by Chengdu University of Traditional Chinese Medicine. <a href="https://www.cdutcm.edu.cn/info/1074/16271.htm">Event report ↗</a></sub>
+</p>
+
+<a name="in-photographs"></a>
+
+## Selected photographs
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <a href="https://tfzyycxg.cdutcm.edu.cn/zonghexinwen/393.html"><img src="hu-changjiang-scholarship-2026.jpg" width="350" alt="Liang Xu and a university representative holding the donation cheque at the Hu Changjiang Scholarship ceremony"></a>
-    </td>
-    <td width="50%" valign="middle">
-      <a href="https://www.cdutcm.edu.cn/xdzycyxy/info/1581/3941.htm"><img src="hu-changjiang-scholarship-venue-2026.jpg" width="350" alt="Audience and stage at the Hu Changjiang Scholarship donation ceremony"></a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
+      <a href="hu-changjiang-scholarship-2026.jpg"><img src="hu-changjiang-scholarship-2026-thumb.jpg" width="350" alt="Liang Xu and a university representative holding the donation cheque at the Hu Changjiang Scholarship ceremony"></a><br>
       <strong>Hu Changjiang Scholarship</strong><br>
-      <sub>Donation presentation · 12 May 2026</sub>
+      <sub>Introduced the scholarship · 12 May 2026</sub><br>
+      <sub><a href="https://tfzyycxg.cdutcm.edu.cn/zonghexinwen/393.html">Event report ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Hu Changjiang Scholarship</strong><br>
-      <sub>Ceremony venue · 12 May 2026</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <a href="https://www.cdutcm.edu.cn/info/1074/137651.htm"><img src="zhang-qicheng-scholarship-awards-2025.jpg" width="350" alt="Scholarship recipients and presenters at the Zhang Qicheng Scholarship award ceremony"></a>
-    </td>
-    <td width="50%" valign="middle">
-      <a href="https://www.cdutcm.edu.cn/info/1074/16271.htm"><img src="zhang-qicheng-scholarship-signing-2024.jpg" width="350" alt="Liang Xu and fellow signatories seated at the table signing the Zhang Qicheng Scholarship donation agreement"></a>
+      <a href="tsinghua-scholarship-address-2023.jpg"><img src="tsinghua-scholarship-address-2023-thumb.jpg" width="350" alt="Liang Xu speaking at the Zhang Qicheng Scholarship donation ceremony at Tsinghua University"></a><br>
+      <strong>Zhang Qicheng Scholarship at Tsinghua</strong><br>
+      <sub>Spoke as a donor representative · 6 June 2023</sub><br>
+      <sub><a href="https://www.culturechina.cn/m/214627.html">Event report ↗</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Zhang Qicheng Scholarship</strong><br>
-      <sub>Award ceremony · 15 December 2025</sub>
+      <a href="zhang-qicheng-scholarship-signing-2024.jpg"><img src="zhang-qicheng-scholarship-signing-2024-thumb.jpg" width="350" alt="Liang Xu and fellow signatories seated at the table signing the Zhang Qicheng Scholarship donation agreement"></a><br>
+      <strong>Zhang Qicheng Scholarship signing</strong><br>
+      <sub>Co-signed the donation agreement · 18 April 2024</sub><br>
+      <sub><a href="https://www.cdutcm.edu.cn/info/1074/16271.htm">Event report ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Zhang Qicheng Scholarship</strong><br>
-      <sub>Donation agreement signing · 18 April 2024</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <a href="https://www.culturechina.cn/m/214627.html"><img src="tsinghua-scholarship-address-2023.jpg" width="350" alt="Liang Xu speaking at the Zhang Qicheng Scholarship donation ceremony at Tsinghua University"></a>
-    </td>
-    <td width="50%" valign="middle">
-      <a href="https://www.93sc.gov.cn/view/10034.html"><img src="wenjiang-health-industry-forum-2018.jpg" width="350" alt="Audience and stage at the Wenjiang forum on private enterprise and Chengdu’s health industry"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Zhang Qicheng Scholarship at Tsinghua University</strong><br>
-      <sub>Donor remarks · 6 June 2023</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Wenjiang Health Industry Forum</strong><br>
-      <sub>Forum venue · 12 December 2018</sub>
+      <a href="zhang-qicheng-scholarship-awards-2025.jpg"><img src="zhang-qicheng-scholarship-awards-2025-thumb.jpg" width="350" alt="Scholarship recipients and presenters at the Zhang Qicheng Scholarship award ceremony"></a><br>
+      <strong>Zhang Qicheng Scholarship awards</strong><br>
+      <sub>Helped present awards to ten students · 15 December 2025</sub><br>
+      <sub><a href="https://www.cdutcm.edu.cn/info/1074/137651.htm">Event report ↗</a></sub>
     </td>
   </tr>
 </table>
 
-<sub>Photo sources include Chengdu University of Traditional Chinese Medicine, Tsinghua University Education Foundation (via Culture China) and the Jiusan Society Sichuan Committee. Select a gallery photo to open the event report.</sub>
+<sub>Photographs from Chengdu University of Traditional Chinese Medicine and Tsinghua University Education Foundation (via Culture China).</sub>
 
 ## Education
 
