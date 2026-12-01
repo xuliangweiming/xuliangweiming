@@ -19,7 +19,7 @@ My professional background is in the traditional Chinese medicine sector in Chen
 - **Practice Professor**, Western Business School, Southwestern University of Finance and Economics. Three-year appointment issued in May 2025.
 
 <p>
-  <a href="industry-mentor-appointment.jpg"><img src="industry-mentor-appointment.jpg" width="540" alt="Two people on stage holding a certificate folder at the School of Accounting industry mentor appointment presentation"></a><br>
+  <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/industry-mentor-appointment.jpg"><img src="industry-mentor-appointment.jpg" width="540" alt="Two people on stage holding a certificate folder at the School of Accounting industry mentor appointment presentation"></a><br>
   <sub>Industry mentor appointment presentation, School of Accounting, Southwestern University of Finance and Economics.</sub>
 </p>
 
@@ -31,7 +31,7 @@ My professional background is in the traditional Chinese medicine sector in Chen
 - **Social practice mentor, 优师计划.** Recognised for this role by the Communist Youth League committee of Beijing Normal University’s Zhuhai campus and the Beijing Normal University Education Foundation.
 
 <p>
-  <a href="zhang-qicheng-scholarship-address-2024.jpg"><img src="zhang-qicheng-scholarship-address-2024.jpg" width="740" alt="Liang Xu speaking at the Zhang Qicheng Scholarship signing ceremony"></a><br>
+  <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/zhang-qicheng-scholarship-address-2024.jpg"><img src="zhang-qicheng-scholarship-address-2024.jpg" width="740" alt="Liang Xu speaking at the Zhang Qicheng Scholarship signing ceremony"></a><br>
   <sub>Spoke as a donor representative at the Zhang Qicheng Scholarship signing ceremony · 18 April 2024. Photo by Chengdu University of Traditional Chinese Medicine. <a href="https://www.cdutcm.edu.cn/info/1074/16271.htm">Event report ↗</a></sub>
 </p>
 
@@ -42,13 +42,13 @@ My professional background is in the traditional Chinese medicine sector in Chen
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="hu-changjiang-scholarship-2026.jpg"><img src="hu-changjiang-scholarship-2026-thumb.jpg" width="350" alt="Liang Xu and a university representative holding the donation cheque at the Hu Changjiang Scholarship ceremony"></a><br>
+      <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/hu-changjiang-scholarship-2026.jpg"><img src="hu-changjiang-scholarship-2026-thumb.jpg" width="350" alt="Liang Xu and a university representative holding the donation cheque at the Hu Changjiang Scholarship ceremony"></a><br>
       <strong>Hu Changjiang Scholarship</strong><br>
       <sub>Introduced the scholarship · 12 May 2026</sub><br>
       <sub><a href="https://tfzyycxg.cdutcm.edu.cn/zonghexinwen/393.html">Event report ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="tsinghua-scholarship-address-2023.jpg"><img src="tsinghua-scholarship-address-2023-thumb.jpg" width="350" alt="Liang Xu speaking at the Zhang Qicheng Scholarship donation ceremony at Tsinghua University"></a><br>
+      <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/tsinghua-scholarship-address-2023.jpg"><img src="tsinghua-scholarship-address-2023-thumb.jpg" width="350" alt="Liang Xu speaking at the Zhang Qicheng Scholarship donation ceremony at Tsinghua University"></a><br>
       <strong>Zhang Qicheng Scholarship at Tsinghua</strong><br>
       <sub>Spoke as a donor representative · 6 June 2023</sub><br>
       <sub><a href="https://www.culturechina.cn/m/214627.html">Event report ↗</a></sub>
@@ -56,13 +56,13 @@ My professional background is in the traditional Chinese medicine sector in Chen
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="zhang-qicheng-scholarship-signing-2024.jpg"><img src="zhang-qicheng-scholarship-signing-2024-thumb.jpg" width="350" alt="Liang Xu and fellow signatories seated at the table signing the Zhang Qicheng Scholarship donation agreement"></a><br>
+      <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/zhang-qicheng-scholarship-signing-2024.jpg"><img src="zhang-qicheng-scholarship-signing-2024-thumb.jpg" width="350" alt="Liang Xu and fellow signatories seated at the table signing the Zhang Qicheng Scholarship donation agreement"></a><br>
       <strong>Zhang Qicheng Scholarship signing</strong><br>
       <sub>Co-signed the donation agreement · 18 April 2024</sub><br>
       <sub><a href="https://www.cdutcm.edu.cn/info/1074/16271.htm">Event report ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="zhang-qicheng-scholarship-awards-2025.jpg"><img src="zhang-qicheng-scholarship-awards-2025-thumb.jpg" width="350" alt="Scholarship recipients and presenters at the Zhang Qicheng Scholarship award ceremony"></a><br>
+      <a href="https://raw.githubusercontent.com/xuliangweiming/xuliangweiming/main/zhang-qicheng-scholarship-awards-2025.jpg"><img src="zhang-qicheng-scholarship-awards-2025-thumb.jpg" width="350" alt="Scholarship recipients and presenters at the Zhang Qicheng Scholarship award ceremony"></a><br>
       <strong>Zhang Qicheng Scholarship awards</strong><br>
       <sub>Helped present awards to ten students · 15 December 2025</sub><br>
       <sub><a href="https://www.cdutcm.edu.cn/info/1074/137651.htm">Event report ↗</a></sub>
